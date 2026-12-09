@@ -1,0 +1,4 @@
+# Release assets are published as GitHub Release assets, never as tracked files.
+*.zip
+*.z64
+*.32x
