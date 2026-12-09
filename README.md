@@ -423,10 +423,24 @@ available through the Releases page (`VRD64Builder-sources.zip`).
 
 See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [SOURCE_CODE.md](SOURCE_CODE.md) for further information.
 
-No licence has been chosen yet for the project's own files; see [LICENSE.md](LICENSE.md).
-
 The game development repository, internal development history and game source code are not part of this
 distribution repository.
+
+## Licence
+
+The VRD64 Builder's own components are freeware under the
+[VRD64 Builder Freeware License 1.0](LICENSE.md):
+
+- free for personal, non-commercial use, including personal backup copies;
+- you may link to the official download on the Releases page;
+- you may publish gameplay videos, screenshots, streams and reviews, including monetized videos, as far as the
+  project's own rights are concerned;
+- commercial redistribution, bundling with commercial products and redistribution of modified Builder components
+  need prior written permission.
+
+The licence covers only the components for which the project owner holds the rights. It grants no rights to SEGA or
+Nintendo intellectual property. Third-party software keeps its own licence, and mandatory statutory rights are not
+affected.
 
 ## Disclaimer
 
