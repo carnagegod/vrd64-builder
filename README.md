@@ -26,6 +26,12 @@ The VRD64 Builder generates the Nintendo 64 cartridge image locally on your comp
 - 8 GB RAM recommended.
 - Approximately 450 MB for the extracted Builder.
 - At least 1 GB of additional free disk space at the output location while the build runs.
+- The Microsoft Visual C++ v14 Redistributable (x64), version 14.51.36247.0 or newer, installed from Microsoft:
+  [https://aka.ms/vc14/vc_redist.x64.exe](https://aka.ms/vc14/vc_redist.x64.exe). Many computers already have it.
+  The Builder checks for it before it starts. If it is missing or too old, a message shows the required and the
+  installed version with two buttons: **Download from Microsoft** opens this link in your web browser, **Exit**
+  closes the message. The Builder never downloads or installs anything itself: run the downloaded installer, then
+  start the Builder again.
 - Your own legally obtained copy of Virtua Racing Deluxe (USA) for the Sega 32X.
 - A Nintendo 64 with an Expansion Pak, or compatible hardware with 8 MiB of memory.
 
@@ -45,7 +51,9 @@ before it builds anything; the ROM is only read, never changed.
 6. Once completed, copy the generated `vr64.z64` cartridge image to your flashcart or open it in a supported emulator.
 
 The Builder includes the required build tools. No separate compiler, Docker installation or development environment
-is required, and no network connection or administrator rights are needed.
+is required, and the build needs no network connection or administrator rights. Only installing the Microsoft Visual
+C++ Redistributable, if it is not already present, needs administrator rights once. The Builder package contains no
+Microsoft runtime files; it uses the ones the Redistributable installs in Windows.
 
 Build times depend on your computer. A build typically takes approximately 8–30 minutes.
 
