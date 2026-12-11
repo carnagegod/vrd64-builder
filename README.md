@@ -380,7 +380,8 @@ Three-player and four-player races award no records, trophies or unlocks and do 
 Performance depends on the selected frame-rate limit, the course and the combined rendering load of all player
 viewports.
 
-The full race length in three-player and four-player races has been checked only on Big Forest.
+Five-lap races have been successfully completed on all five courses in two-player, three-player and four-player
+split-screen modes during performance testing on original Nintendo 64 hardware.
 
 ### Known visual limitations
 
@@ -389,6 +390,7 @@ The full race length in three-player and four-player races has been checked only
 - Some Highland windows and distant track surfaces seen from the bridge flicker slightly.
 - Sand Park shows a little flicker in a few places.
 - Thin slivers may appear near the PROTOTYPE's rear fins in multiplayer.
+- Some polygon seams on the PROTOTYPE vehicle may appear as small dark pixel artifacts.
 
 ### Reverse Mode
 
